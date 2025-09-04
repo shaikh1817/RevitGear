@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>Revit Gear</Name>
+		<Assembly>RevitGear.dll</Assembly>
+		<AddInId>A649CCF3-0AB3-4CF9-8B0A-5CDF93AE7E04</AddInId>
+		<FullClassName>RevitGear.Application</FullClassName>
+		<VendorId>Mohammed Hussam</VendorId>
+		<VendorDescription>H and H Company</VendorDescription>
+	</AddIn>
+</RevitAddIns>
+
